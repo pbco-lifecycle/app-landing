@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PBCO Lifecycle | Sign in</title>
+<meta name="description" content="Sign in to PBCO Lifecycle, cloud software for commissioning teams: assets, checksheets, deficiencies, RFIs, changes and turnover, on the web and on a tablet in the field.">
+<link rel="icon" href="pbco-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #003460; --blue: #0160a9; --green: #42ac48;
+    --bg: #F4F7FA; --surface: #FFFFFF; --text: #1b2220; --muted: #55606a; --line: #d6dde4;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--bg); color: var(--text); font-family: Archivo, Arial, sans-serif; font-size: 17px; line-height: 1.55; }
+  a { color: var(--blue); }
+  header { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 84px; }
+  header img { height: 56px; width: auto; display: block; }
+  header nav a { color: var(--navy); font-weight: 600; text-decoration: none; }
+  main .wrap { padding-top: 56px; padding-bottom: 56px; }
+  h1 { margin: 0 0 12px; color: var(--navy); font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; font-weight: 800; letter-spacing: -0.015em; }
+  .lead { margin: 0 0 36px; max-width: 680px; color: var(--muted); font-size: 1.15rem; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 28px; max-width: 640px; }
+  .card h2 { margin: 0 0 6px; color: var(--navy); font-size: 1.35rem; font-weight: 800; }
+  .card p { margin: 0 0 18px; color: var(--muted); }
+  label { display: block; font-weight: 600; margin-bottom: 8px; }
+  .addr { display: flex; align-items: stretch; border: 1px solid #b9c3cc; border-radius: 8px; overflow: hidden; background: #fff; }
+  .addr:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .addr input { flex: 1; min-width: 0; border: 0; padding: 12px 14px; font: inherit; color: var(--text); outline: none; }
+  .addr span { display: flex; align-items: center; padding: 0 14px; background: var(--bg); color: var(--muted); border-left: 1px solid var(--line); white-space: nowrap; }
+  button { margin-top: 14px; border: 0; border-radius: 8px; background: var(--navy); color: #fff; font: inherit; font-weight: 700; padding: 12px 22px; cursor: pointer; }
+  button:hover { background: var(--blue); }
+  button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .error { min-height: 1.4em; margin: 10px 0 0; color: #b3261e; font-size: 0.95rem; }
+  .note { margin: 14px 0 0; font-size: 0.95rem; color: var(--muted); }
+  .about { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-top: 48px; }
+  .about h3 { margin: 0 0 6px; color: var(--navy); font-size: 1.05rem; font-weight: 700; }
+  .about p { margin: 0; color: var(--muted); font-size: 1rem; }
+  footer { border-top: 1px solid var(--line); background: var(--surface); }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; padding-top: 20px; padding-bottom: 20px; color: var(--muted); font-size: 0.95rem; }
+  @media (max-width: 520px) {
+    header img { height: 44px; }
+    .card { padding: 20px; }
+    .addr { flex-direction: column; }
+    .addr span { border-left: 0; border-top: 1px solid var(--line); padding: 10px 14px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="https://www.pbcolifecycle.com"><img src="pbco-logo.png" alt="PBCO Lifecycle"></a>
+    <nav><a href="https://www.pbcolifecycle.com">About PBCO Lifecycle</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1>Sign in to PBCO Lifecycle</h1>
+    <p class="lead">Cloud software for commissioning teams: assets, checksheets, deficiencies, RFIs, changes and turnover in one place, on the web and on a tablet in the field. Plan · Build · Commission · Operate.</p>
+
+    <section class="card" aria-labelledby="signin">
+      <h2 id="signin">Your company's address</h2>
+      <p>Each company has its own address and its own database. Type your company's name as it appears in your address.</p>
+      <form id="go" novalidate>
+        <label for="company">Company</label>
+        <div class="addr">
+          <input id="company" name="company" autocomplete="organization" autocapitalize="none" spellcheck="false" placeholder="yourcompany">
+          <span>.pbcolifecycle.app</span>
+        </div>
+        <button type="submit">Go to sign in</button>
+        <p class="error" id="error" role="alert"></p>
+      </form>
+      <p class="note">Not sure of your address? Your company's PBCO Lifecycle administrator has it, or write to <a href="mailto:info@pbcolifecycle.com">info@pbcolifecycle.com</a>.</p>
+    </section>
+
+    <section class="about" aria-label="About">
+      <div>
+        <h3>Built for commissioning</h3>
+        <p>Standard checksheets for every discipline and phase, with sign-offs, deficiencies and turnover packages that show what is complete at handover.</p>
+      </div>
+      <div>
+        <h3>Works in the field</h3>
+        <p>The tablet app works with no signal at the asset and syncs when it is back in coverage.</p>
+      </div>
+      <div>
+        <h3>Hosted in Canada</h3>
+        <p>Runs on Microsoft Azure in Canadian data centres. Each company's records are kept in a database of its own.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>PBCO Lifecycle · Alberta, Canada</span>
+    <span><a href="mailto:info@pbcolifecycle.com">info@pbcolifecycle.com</a> · <a href="https://www.pbcolifecycle.com">www.pbcolifecycle.com</a></span>
+  </div>
+</footer>
+
+<script>
+  // Takes the person to their company's own address. Only letters, numbers and hyphens make an address.
+  document.getElementById("go").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = document.getElementById("company").value.trim().toLowerCase()
+      .replace(/^https?:\/\//, "").replace(/\.pbcolifecycle\.app.*$/, "");
+    var error = document.getElementById("error");
+    if (!/^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$/.test(name)) {
+      error.textContent = name ? "Use only letters, numbers and hyphens, as in your address." : "Type your company's name first.";
+      return;
+    }
+    error.textContent = "";
+    window.location.href = "https://" + name + ".pbcolifecycle.app/";
+  });
+</script>
+</body>
+</html>
